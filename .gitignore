@@ -1,0 +1,15 @@
+.idea/
+*.iml
+target/
+.mvn/
+gradle/
+
+.classpath
+.project
+bin/
+.settings/
+
+# Gradle
+.gradle
+/build/
+
